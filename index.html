@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>오늘 뭐먹지 🍴</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gaegu:wght@400;700&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="board">
+
+  <header class="board-head">
+    <p class="eyebrow">오늘의 메뉴판</p>
+    <h1 class="title">오늘 뭐먹지<span class="chopstick">🥢</span></h1>
+    <p class="sub">칸을 채우고, 돌리고, 군말없이 먹으러 가기</p>
+  </header>
+
+  <div class="stage">
+
+    <div class="wheel-wrap">
+      <div class="pointer" aria-hidden="true"></div>
+      <canvas id="wheel" width="480" height="480"></canvas>
+      <button id="spinBtn" class="hub" type="button">
+        <span>돌려</span>
+      </button>
+    </div>
+
+    <div class="result" id="result" role="status" aria-live="polite"></div>
+
+    <section class="menu-panel" aria-label="메뉴 10칸 입력">
+      <div class="panel-head">
+        <h2>메뉴판 채우기</h2>
+        <button id="resetBtn" class="ghost-btn" type="button">기본값으로</button>
+      </div>
+      <ol class="menu-list" id="menuList"><!-- inputs injected by JS --></ol>
+    </section>
+
+  </div>
+
+  <footer class="board-foot">
+    <p>빈 칸은 룰렛에서 빠져요. 입력하면 바로 판에 반영됩니다.</p>
+  </footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
